@@ -11,7 +11,8 @@
 
 * **Proyecto en Figma (Lienzo y Sistema de Diseño):** [Ver archivo en Figma](https://www.figma.com/design/tYRYfYinXc5Cvmzl6OJjka/Parcial-N%C2%B02---Interfaz-dde-Usuairo---pulsoticket?node-id=9-13157&t=kPvtSlMTHi0HW9kD-1)
 * **Prototipo Interactivo en Figma:** [Ver archivo en Figma](https://www.figma.com/proto/tYRYfYinXc5Cvmzl6OJjka/Parcial-N%C2%B02---Interfaz-dde-Usuairo---pulsoticket?node-id=9-13157&t=K9hAISlBolhk7P4D-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=9%3A13157)
-* **Sitio Web Desplegado (GitHub Pages / Vercel):** [Pegar aquí el enlace de GitHub Pages o Vercel]
+* **Repositorio de GitHub:** [Ver en GitHub](https://github.com/deXsin/pulsoticket-parcial-ui)
+* **Sitio Web Desplegado (GitHub Pages):** [Ver en GitHub Pages](https://dexsin.github.io/pulsoticket-parcial-ui/)
 
 ---
 
