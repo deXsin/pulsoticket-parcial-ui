@@ -1,0 +1,642 @@
+/* =========================================
+   1. ENCABEZADO Y ESTRUCTURA DE 2 COLUMNAS
+   ========================================= */
+.payment-header {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.payment-page-title {
+    font-family: var(--font-heading);
+    font-size: 3.2rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.0219em;
+    color: var(--text-main);
+}
+
+.payment-page-subtitle {
+    font-family: var(--font-body);
+    font-size: 1.4rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+/* ==========================================================================
+   LAYOUT DE 2 COLUMNAS (FLEXBOX)
+   ========================================================================== */
+.payment-layout {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2.4rem;
+}
+
+/* =========================================
+   2. COLUMNA IZQUIERDA: MEDIOS DE PAGO Y TARJETA
+   ========================================= */
+.payment-method-card {
+    width: calc(58.5% - 1.2rem);
+    padding: 2.8rem;
+    background-color: var(--bg-card);
+    border: 0.1rem solid var(--border-color);
+    border-radius: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+}
+
+.payment-card-title {
+    font-family: var(--font-heading);
+    font-size: 2.4rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.0292em;
+    color: var(--text-main);
+}
+
+.payment-tabs {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.payment-tab {
+    width: 100%;
+    min-height: 5.6rem;
+    padding: 1.4rem 1.6rem;
+    background-color: var(--bg-main);
+    border: 0.1rem solid var(--border-color);
+    border-radius: 0.8rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.payment-tab-active {
+    min-height: 6.4rem;
+    background-color: var(--bg-badge-hero);
+    border: 0.2rem solid var(--primary);
+}
+
+.payment-tab-left {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.payment-tab-icon {
+    width: 2rem;
+    height: 2rem;
+    flex-shrink: 0;
+}
+
+.payment-tab-icon img {
+    width: 2rem;
+    height: 2rem;
+}
+
+.payment-tab-label {
+    font-family: var(--font-body);
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.payment-tab-label-muted {
+    font-weight: 400;
+    color: var(--text-muted);
+}
+
+.payment-tab-check {
+    font-family: var(--font-body);
+    font-size: 1.8rem;
+    font-weight: 400;
+    color: var(--text-main);
+}
+
+.accepted-brands-row {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.accepted-brands-note {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: var(--text-muted);
+}
+
+.accepted-brands-names {
+    font-family: var(--font-body);
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.card-fields-stack {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.payment-field {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.payment-field-row {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2.4rem;
+}
+
+.payment-field-half {
+    flex: 1;
+}
+
+.payment-field-label {
+    font-family: var(--font-body);
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--text-main);
+}
+
+.payment-field-box {
+    width: 100%;
+    height: 5.2rem;
+    padding: 0 1.6rem;
+    background-color: var(--bg-card);
+    border: 0.1rem solid var(--state-success);
+    border-radius: 0.8rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.payment-field-value {
+    font-family: var(--font-body);
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--text-main);
+}
+
+.payment-field-right {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+}
+
+.visa-badge {
+    padding: 0.3rem 0.8rem;
+    background-color: var(--primary-soft);
+    border: 0.1rem solid var(--primary);
+    border-radius: 0.4rem;
+    font-family: var(--font-mono);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-primary-light);
+    cursor: default;
+}
+
+.payment-check-icon {
+    width: 2rem;
+    height: 2rem;
+    flex-shrink: 0;
+}
+
+.payment-check-icon img {
+    width: 2rem;
+    height: 2rem;
+}
+
+.ssl-security-box {
+    width: 100%;
+    padding-top: 2rem;
+    border-top: 0.1rem solid var(--border-color);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.ssl-icon {
+    width: 2.4rem;
+    height: 2.4rem;
+    flex-shrink: 0;
+}
+
+.ssl-icon img {
+    width: 2.4rem;
+    height: 2.4rem;
+}
+
+.ssl-text-col {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.ssl-title {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--text-main);
+}
+
+.ssl-subtitle {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: var(--text-muted);
+}
+
+.payment-actions-stack {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.btn-danger-outline {
+    background-color: transparent;
+    color: var(--state-error);
+    border: 0.1rem solid var(--state-error);
+}
+
+.btn-danger-outline:hover,
+.btn-danger-outline:focus {
+    background-color: var(--state-error-soft);
+}
+
+.btn-danger-filled {
+    height: 4.8rem;
+    background-color: var(--state-error);
+    color: var(--text-main);
+    border: 0.1rem solid var(--state-error);
+}
+
+.btn-danger-filled:hover,
+.btn-danger-filled:focus {
+    opacity: 0.9;
+}
+
+.payment-terms-note {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+/* =========================================
+   3. COLUMNA DERECHA: RESUMEN DE COMPRA
+   ========================================= */
+.final-review-card {
+    width: calc(41.5% - 1.2rem);
+    padding: 2.8rem;
+    background-color: var(--bg-card);
+    border: 0.1rem solid var(--border-color);
+    border-radius: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.review-event-header {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.6rem;
+}
+
+.review-event-thumb {
+    width: 9.6rem;
+    height: 9.6rem;
+    border-radius: 0.8rem;
+    overflow: hidden;
+    flex-shrink: 0;
+    background-color: var(--bg-main);
+}
+
+.review-event-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.review-event-details {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+}
+
+.review-category-pill {
+    padding: 0.4rem 1rem;
+    background-color: var(--primary-soft);
+    border: 0.1rem solid var(--primary);
+    border-radius: 99.9rem;
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: 0.04rem;
+    color: var(--text-primary-light);
+    cursor: default;
+}
+
+.review-event-title {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+    color: var(--text-main);
+}
+
+.review-event-meta {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--text-muted);
+}
+
+.review-info-block {
+    width: 100%;
+    padding: 1.6rem;
+    background-color: var(--bg-main);
+    border: 0.1rem solid var(--border-color);
+    border-radius: 0.8rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.review-block-top {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.review-block-title {
+    font-family: var(--font-body);
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.review-edit-link {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--accent-date);
+    text-decoration: underline;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.review-edit-link:hover,
+.review-edit-link:focus {
+    color: var(--text-main);
+}
+
+.review-block-mono {
+    font-family: var(--font-mono);
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+.review-block-sub {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--text-muted);
+}
+
+.review-breakdown {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.review-breakdown-row {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.review-breakdown-label {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--text-muted);
+}
+
+.review-breakdown-val {
+    font-family: var(--font-mono);
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+.review-total-row {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.review-total-label {
+    font-family: var(--font-body);
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--text-main);
+}
+
+.review-total-amount {
+    font-family: var(--font-mono);
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+/* =========================================
+   4. MODAL DE CANCELACIÓN SUPERPUESTO SIN JS
+   ========================================= */
+.modal-toggle {
+    display: none;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    padding: 2rem;
+    background-color: rgba(11, 15, 25, 0.85);
+    z-index: 100;
+    display: none;
+}
+
+.modal-toggle:checked ~ .modal-overlay {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-dialog {
+    width: 100%;
+    max-width: 44rem;
+    padding: 2.4rem;
+    background-color: var(--bg-card);
+    border: 0.2rem solid var(--state-error);
+    border-radius: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
+.modal-header-row {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.modal-alert-icon {
+    width: 2.8rem;
+    height: 2.8rem;
+    flex-shrink: 0;
+}
+
+.modal-alert-icon img {
+    width: 2.8rem;
+    height: 2.8rem;
+}
+
+.modal-title {
+    font-family: var(--font-heading);
+    font-size: 1.9rem;
+    font-weight: 800;
+    line-height: 1.25;
+    color: var(--text-main);
+}
+
+.modal-description {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+.modal-actions-row {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.modal-btn {
+    flex: 1;
+    height: 4.8rem;
+}
+
+/* =========================================
+   DISEÑO RESPONSIVE (TABLET Y CELULAR)
+   ========================================= */
+/* Apilado de medios de pago y resumen de compra en Tablet */
+@media (max-width: 1024px) {
+    .payment-layout {
+        flex-direction: column;
+    }
+
+    .payment-method-card,
+    .final-review-card {
+        width: 100%;
+    }
+}
+
+/* Campos de tarjeta y botones del modal al 100% en Celular */
+@media (max-width: 768px) {
+    .payment-page-title {
+        font-size: 2.6rem;
+    }
+
+    .payment-method-card,
+    .final-review-card {
+        padding: 2rem;
+    }
+
+    .accepted-brands-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.4rem;
+    }
+
+    .payment-field-row {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .payment-field-half {
+        width: 100%;
+        flex: none;
+    }
+
+    .modal-actions-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .modal-btn {
+        width: 100%;
+        flex: none;
+    }
+
+    .review-total-amount {
+        font-size: 2.2rem;
+    }
+}
+

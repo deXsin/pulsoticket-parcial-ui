@@ -1,0 +1,411 @@
+/* =========================================
+   1. ENCABEZADO Y ESTRUCTURA DE 2 COLUMNAS
+   ========================================= */
+.buyer-header {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.buyer-page-title {
+    font-family: var(--font-heading);
+    font-size: 3.2rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.0219em;
+    color: var(--text-main);
+}
+
+.buyer-page-subtitle {
+    font-family: var(--font-body);
+    font-size: 1.4rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+/* ==========================================================================
+   LAYOUT DE 2 COLUMNAS (FLEXBOX)
+   ========================================================================== */
+.buyer-layout {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2.4rem;
+}
+
+/* =========================================
+   2. COLUMNA IZQUIERDA: FORMULARIO DEL TITULAR
+   ========================================= */
+.buyer-form-card {
+    width: calc(58.5% - 1.2rem);
+    padding: 2.8rem;
+    background-color: var(--bg-card);
+    border: 0.1rem solid var(--border-color);
+    border-radius: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+}
+
+.buyer-form-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.buyer-card-title {
+    font-family: var(--font-heading);
+    font-size: 2.4rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.0292em;
+    color: var(--text-main);
+}
+
+.buyer-card-desc {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+.buyer-fields-group {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+}
+
+.form-field {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.field-label {
+    font-family: var(--font-body);
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--text-main);
+}
+
+.field-box {
+    width: 100%;
+    height: 5.2rem;
+    padding: 0 1.6rem;
+    background-color: var(--bg-card);
+    border-radius: 0.8rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.2rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Estados de validación del formulario (Por defecto / Éxito / Foco / Error) */
+.field-box-default {
+    border: 0.1rem solid var(--border-color);
+}
+
+.field-box-success {
+    border: 0.1rem solid var(--state-success);
+}
+
+.field-box-focus {
+    border: 0.2rem solid var(--primary);
+}
+
+.field-box-error {
+    border: 0.2rem solid var(--state-error);
+}
+
+.error-input-link {
+    display: flex;
+    width: 100%;
+    cursor: pointer;
+}
+
+.error-input-link:hover .field-box-error,
+.error-input-link:focus .field-box-error {
+    box-shadow: 0 0 0 0.3rem var(--state-error-soft);
+}
+
+.field-value {
+    font-family: var(--font-body);
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--text-main);
+}
+
+.field-value-muted {
+    color: var(--text-muted);
+}
+
+.field-icon {
+    width: 2rem;
+    height: 2rem;
+    flex-shrink: 0;
+}
+
+.field-icon img {
+    width: 2rem;
+    height: 2rem;
+}
+
+.field-help {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.field-help-error {
+    color: var(--state-error);
+}
+
+.field-help-muted {
+    color: var(--text-muted);
+}
+
+.form-status-msg {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.form-status-error {
+    color: var(--state-error);
+}
+
+.form-status-success {
+    color: var(--state-success);
+}
+
+.buyer-form-actions {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.btn-action-half {
+    flex: 1;
+    height: 5.6rem;
+}
+
+/* =========================================
+   3. COLUMNA DERECHA: RESUMEN DE RESERVA
+   ========================================= */
+.reservation-card {
+    width: calc(41.5% - 1.2rem);
+    padding: 2.8rem;
+    background-color: var(--bg-card);
+    border: 0.1rem solid var(--border-color);
+    border-radius: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+}
+
+.reserved-event-row {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.6rem;
+}
+
+.reserved-event-thumb {
+    width: 9.6rem;
+    height: 9.6rem;
+    border-radius: 0.8rem;
+    overflow: hidden;
+    flex-shrink: 0;
+    background-color: var(--bg-main);
+}
+
+.reserved-event-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.reserved-event-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.reserved-event-title {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.0389em;
+    color: var(--text-main);
+    margin-bottom: 0.4rem;
+}
+
+.reserved-event-meta {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+.reservation-pill {
+    align-self: flex-start;
+    padding: 0.6rem 1.4rem;
+    background-color: var(--primary-soft);
+    border: 0.1rem solid var(--primary);
+    border-radius: 99.9rem;
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: 0.04rem;
+    text-transform: uppercase;
+    color: var(--text-primary-light);
+    cursor: default;
+}
+
+.breakdown-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
+.breakdown-row {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.breakdown-label {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--text-muted);
+}
+
+.breakdown-value {
+    font-family: var(--font-mono);
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+.breakdown-note {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+.reservation-total-row {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.reservation-total-label {
+    font-family: var(--font-body);
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--text-main);
+}
+
+.reservation-total-amount {
+    font-family: var(--font-mono);
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.privacy-notice {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.privacy-icon {
+    width: 1.6rem;
+    height: 1.6rem;
+    flex-shrink: 0;
+    margin-top: 0.2rem;
+}
+
+.privacy-icon img {
+    width: 1.6rem;
+    height: 1.6rem;
+}
+
+.privacy-text {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+/* =========================================
+   DISEÑO RESPONSIVE (TABLET Y CELULAR)
+   ========================================= */
+/* Apilado de formulario y resumen de reserva en Tablet */
+@media (max-width: 1024px) {
+    .buyer-layout {
+        flex-direction: column;
+    }
+
+    .buyer-form-card,
+    .reservation-card {
+        width: 100%;
+    }
+}
+
+/* Ajuste de botones del formulario al 100% en Celular */
+@media (max-width: 768px) {
+    .buyer-page-title {
+        font-size: 2.6rem;
+    }
+
+    .buyer-form-card,
+    .reservation-card {
+        padding: 2rem;
+    }
+
+    .buyer-form-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn-action-half {
+        width: 100%;
+        flex: none;
+    }
+
+    .reservation-total-amount {
+        font-size: 2.2rem;
+    }
+}
+

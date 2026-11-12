@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Plataforma de venta de entradas digitales para eventos culturales PulsoTicket" />
+    <meta name="robots" content="index, follow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulsoTicket - Cartelera de Eventos Culturales</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/index.css" />
+</head>
+<body>
+    <!-- CABECERA Y NAVEGACIÓN PRINCIPAL -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="./index.html" class="brand">
+                <figure class="brand-isotipo">
+                    <img src="./Assets/icon-logo.svg" alt="Isotipo PulsoTicket" />
+                </figure>
+                <span class="brand-name">pulsoticket</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="./index.html" class="nav-link nav-link-active">Cartelera</a>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-link">Recitales</span>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-link">Teatro</span>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-link">Conferencias</span>
+                    </li>
+                </ul>
+                <span class="btn btn-secondary">Mis Entradas / Ayuda</span>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- SECCIÓN 1: HERO BANNER DESTACADO -->
+        <section class="hero-banner">
+            <figure class="hero-media">
+                <img src="./Assets/hero-duki.jpg" alt="Concierto masivo Duki: Ameri World Tour en Vivo" />
+            </figure>
+            <div class="hero-overlay">
+                <div class="hero-content">
+                    <span class="hero-badge">★ EVENTO DESTACADO • RECITAL EN VIVO</span>
+                    <h1 class="hero-title">DUKI: Ameri World Tour en Vivo</h1>
+                    <p class="hero-subtitle">Sábado 21 de Noviembre, 21:00 hs • Anfiteatro Central (Zona Centro)</p>
+                    <div class="hero-actions">
+                        <a href="./html/detalle.html" class="btn btn-primary btn-hero">Ver Detalles y Comprar →</a>
+                        <span class="hero-price">Desde $30.000</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: BARRA DE BÚSQUEDA Y FILTROS DESPLEGABLES -->
+        <section class="filters-panel" aria-label="Buscador y filtros de eventos">
+            <!-- Buscador por texto y selectores de Ubicación / Fecha -->
+            <form class="search-row" action="#" method="get">
+                <label class="search-input-box">
+                    <figure class="search-icon">
+                        <img src="./Assets/icon-search.svg" alt="Buscar" />
+                    </figure>
+                    <input
+                        type="search"
+                        name="q"
+                        class="search-input"
+                        placeholder="Buscar por artista, teatro o conferencia..."
+                    />
+                </label>
+
+                <label class="filter-select-box">
+                    <select name="ubicacion" class="filter-select" aria-label="Filtrar por ubicación">
+                        <option value="todas">Ubicación: Todas las zonas</option>
+                        <option value="centro">Zona Centro</option>
+                        <option value="sur">Zona Sur</option>
+                        <option value="norte">Zona Norte</option>
+                        <option value="costanera">Costanera</option>
+                    </select>
+                </label>
+
+                <label class="filter-select-box filter-select-date">
+                    <select name="fecha" class="filter-select" aria-label="Filtrar por fecha">
+                        <option value="2026-11">Fecha: Noviembre 2026</option>
+                        <option value="finde">Este fin de semana</option>
+                        <option value="proxima">Próxima semana</option>
+                    </select>
+                </label>
+            </form>
+
+            <!-- Píldoras de filtro por categoría -->
+            <ul class="category-chips">
+                <li class="chip-item">
+                    <a href="#cartelera" class="filter-chip filter-chip-active">Todos los eventos</a>
+                </li>
+                <li class="chip-item">
+                    <a href="#cartelera" class="filter-chip">Recitales</a>
+                </li>
+                <li class="chip-item">
+                    <a href="#cartelera" class="filter-chip">Espectáculos Teatrales</a>
+                </li>
+                <li class="chip-item">
+                    <a href="#cartelera" class="filter-chip">Conferencias</a>
+                </li>
+            </ul>
+        </section>
+
+        <!-- SECCIÓN 3: GRILLA DE EVENTOS EN CARTELERA -->
+        <section class="billboard-section" aria-label="Próximos espectáculos">
+            <div class="billboard-header">
+                <h2 class="section-title">Próximos espectáculos</h2>
+                <span class="results-count">Mostrando 6 resultados</span>
+            </div>
+
+            <div class="events-flex">
+                <!-- Tarjeta 1: Duki (Evento interactivo conectado al flujo de compra) -->
+                <article class="event-card">
+                    <a href="./html/detalle.html" class="card-link">
+                        <div class="card-media-wrap">
+                            <figure class="card-figure">
+                                <img src="./Assets/card-duki.jpg" alt="Duki: Ameri World Tour" />
+                            </figure>
+                            <span class="card-category-tag">RECITAL</span>
+                        </div>
+                    </a>
+                    <div class="card-body">
+                        <a href="./html/detalle.html" class="card-link">
+                            <time class="card-date" datetime="2026-11-21T21:00">Sáb 21 Nov, 21:00 hs</time>
+                            <h3 class="card-title">Duki: Ameri World Tour</h3>
+                            <div class="card-venue">
+                                <figure class="venue-icon">
+                                    <img src="./Assets/icon-mappin.svg" alt="Ubicación" />
+                                </figure>
+                                <span class="venue-text">Anfiteatro Central (Zona Centro)</span>
+                            </div>
+                            <hr class="card-divider" />
+                            <p class="card-price">Desde $30.000</p>
+                        </a>
+                        <a href="./html/detalle.html" class="btn btn-primary btn-card">Comprar Entradas</a>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 2: Airbag -->
+                <article class="event-card">
+                    <div class="card-media-wrap">
+                        <figure class="card-figure">
+                            <img src="./Assets/card-airbag.jpg" alt="Airbag: Jinetes Cromados Tour" />
+                        </figure>
+                        <span class="card-category-tag">RECITAL</span>
+                    </div>
+                    <div class="card-body">
+                        <time class="card-date" datetime="2026-11-27T21:30">Vie 27 Nov, 21:30 hs</time>
+                        <h3 class="card-title">Airbag: Jinetes Cromados Tour</h3>
+                        <div class="card-venue">
+                            <figure class="venue-icon">
+                                <img src="./Assets/icon-mappin.svg" alt="Ubicación" />
+                            </figure>
+                            <span class="venue-text">Estadio Cubierto Sur (Zona Sur)</span>
+                        </div>
+                        <hr class="card-divider" />
+                        <p class="card-price">Desde $22.000</p>
+                        <span class="btn btn-primary btn-card">Comprar Entradas</span>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 3: Ricardo Darín -->
+                <article class="event-card">
+                    <div class="card-media-wrap">
+                        <figure class="card-figure">
+                            <img src="./Assets/card-darin.jpg" alt="Escenas de la Vida Conyugal — Ricardo Darín" />
+                        </figure>
+                        <span class="card-category-tag">TEATRO</span>
+                    </div>
+                    <div class="card-body">
+                        <time class="card-date" datetime="2026-11-22T20:00">Dom 22 Nov, 20:00 hs</time>
+                        <h3 class="card-title">Escenas de la Vida Conyugal — Ricardo Darín</h3>
+                        <div class="card-venue">
+                            <figure class="venue-icon">
+                                <img src="./Assets/icon-mappin.svg" alt="Ubicación" />
+                            </figure>
+                            <span class="venue-text">Teatro Cine Avenida (Zona Centro)</span>
+                        </div>
+                        <hr class="card-divider" />
+                        <p class="card-price">Desde $18.000</p>
+                        <span class="btn btn-primary btn-card">Comprar Entradas</span>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 4: Nerdearla -->
+                <article class="event-card">
+                    <div class="card-media-wrap">
+                        <figure class="card-figure">
+                            <img src="./Assets/card-nerdearla.jpg" alt="Nerdearla: IA, Diseño y Futuro Digital" />
+                        </figure>
+                        <span class="card-category-tag">CONFERENCIA</span>
+                    </div>
+                    <div class="card-body">
+                        <time class="card-date" datetime="2026-11-24T18:00">Mar 24 Nov, 18:00 hs</time>
+                        <h3 class="card-title">Nerdearla: IA, Diseño y Futuro Digital</h3>
+                        <div class="card-venue">
+                            <figure class="venue-icon">
+                                <img src="./Assets/icon-mappin.svg" alt="Ubicación" />
+                            </figure>
+                            <span class="venue-text">Auditorio del Puerto (Costanera)</span>
+                        </div>
+                        <hr class="card-divider" />
+                        <p class="card-price">Desde $8.500</p>
+                        <span class="btn btn-primary btn-card">Comprar Entradas</span>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 5: Stand-Up Lucas Upstein -->
+                <article class="event-card">
+                    <div class="card-media-wrap">
+                        <figure class="card-figure">
+                            <img src="./Assets/card-standup.jpg" alt="Stand-Up en Gira: Lucas Upstein" />
+                        </figure>
+                        <span class="card-category-tag">TEATRO</span>
+                    </div>
+                    <div class="card-body">
+                        <time class="card-date" datetime="2026-11-26T22:00">Jue 26 Nov, 22:00 hs</time>
+                        <h3 class="card-title">Stand-Up en Gira: Lucas Upstein</h3>
+                        <div class="card-venue">
+                            <figure class="venue-icon">
+                                <img src="./Assets/icon-mappin.svg" alt="Ubicación" />
+                            </figure>
+                            <span class="venue-text">Sala Cultural Austral (Zona Norte)</span>
+                        </div>
+                        <hr class="card-divider" />
+                        <p class="card-price">Desde $12.000</p>
+                        <span class="btn btn-primary btn-card">Comprar Entradas</span>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 6: Divididos (Estado Agotado / Sin cupo disponible) -->
+                <article class="event-card event-card-soldout">
+                    <div class="card-media-wrap">
+                        <figure class="card-figure">
+                            <img src="./Assets/card-divididos.jpg" alt="Divididos: La Aplanadora del Rock" />
+                        </figure>
+                        <span class="card-category-tag">RECITAL</span>
+                        <span class="card-status-tag">AGOTADO</span>
+                    </div>
+                    <div class="card-body">
+                        <time class="card-date" datetime="2026-11-28T21:00">Sáb 28 Nov, 21:00 hs</time>
+                        <h3 class="card-title">Divididos: La Aplanadora del Rock</h3>
+                        <div class="card-venue">
+                            <figure class="venue-icon">
+                                <img src="./Assets/icon-mappin.svg" alt="Ubicación" />
+                            </figure>
+                            <span class="venue-text">Polideportivo Municipal (Zona Centro)</span>
+                        </div>
+                        <hr class="card-divider" />
+                        <p class="card-price card-price-muted">Cupo completo</p>
+                        <span class="btn btn-disabled btn-card" aria-disabled="true">Entradas Agotadas</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-identity">
+                <span class="footer-brand">PulsoTicket</span>
+                <p class="footer-copy">© 2026 PulsoTicket · La cultura se vive en primera fila.</p>
+            </div>
+            <ul class="footer-links">
+                <li class="footer-link-item">
+                    <a href="mailto:ayuda@pulsoticket.com" class="footer-link">Soporte: ayuda@pulsoticket.com</a>
+                </li>
+                <li class="footer-link-item">
+                    <a href="#terminos" class="footer-link">Términos y condiciones</a>
+                </li>
+                <li class="footer-link-item">
+                    <a href="#privacidad" class="footer-link">Privacidad</a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
+

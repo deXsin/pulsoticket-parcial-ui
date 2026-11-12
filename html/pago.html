@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Plataforma de venta de entradas digitales para eventos culturales PulsoTicket" />
+    <meta name="robots" content="index, follow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulsoTicket - Resumen y Pago</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/pago.css" />
+</head>
+
+<body>
+    <!-- Checkbox oculto para abrir/cerrar el modal de cancelación (05B) sin JavaScript ni selectores #id -->
+    <input type="checkbox" id="cancel-modal-state" class="modal-toggle" aria-hidden="true" />
+
+    <!-- CABECERA Y NAVEGACIÓN PRINCIPAL -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="../index.html" class="brand">
+                <figure class="brand-isotipo">
+                    <img src="../Assets/icon-logo.svg" alt="Isotipo PulsoTicket" />
+                </figure>
+                <span class="brand-name">pulsoticket</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="../index.html" class="nav-link nav-link-active">Cartelera</a>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-link">Recitales</span>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-link">Teatro</span>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-link">Conferencias</span>
+                    </li>
+                </ul>
+                <span class="btn btn-secondary">Mis Entradas / Ayuda</span>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- STEPPER DE PROGRESO: PASO 3 ACTIVO -->
+        <nav class="stepper" aria-label="Progreso de compra">
+            <ul class="stepper-list">
+                <li class="stepper-item stepper-item-done">
+                    <a href="./sectores.html" class="stepper-step-link">
+                        <span class="stepper-circle">✓</span>
+                        <span class="stepper-label">Selección</span>
+                    </a>
+                    <span class="stepper-line"></span>
+                </li>
+                <li class="stepper-item stepper-item-done">
+                    <a href="./comprador.html" class="stepper-step-link">
+                        <span class="stepper-circle">✓</span>
+                        <span class="stepper-label">Comprador</span>
+                    </a>
+                    <span class="stepper-line"></span>
+                </li>
+                <li class="stepper-item stepper-item-active">
+                    <span class="stepper-circle">3</span>
+                    <span class="stepper-label">Resumen y Pago</span>
+                    <span class="stepper-line"></span>
+                </li>
+                <li class="stepper-item">
+                    <span class="stepper-circle">4</span>
+                    <span class="stepper-label">Entrada Digital</span>
+                </li>
+            </ul>
+        </nav>
+
+        <section class="payment-header">
+            <h1 class="payment-page-title">A un paso de estar ahí.</h1>
+            <p class="payment-page-subtitle">Revisa tu selección y completa el pago para recibir tus entradas.</p>
+        </section>
+
+        <!-- TEMPORIZADOR DE RESERVA ACTIVA -->
+        <section class="timer-banner" aria-label="Tiempo restante de reserva">
+            <div class="timer-banner-left">
+                <figure class="timer-icon">
+                    <img src="../Assets/icon-timer.svg" alt="Temporizador" />
+                </figure>
+                <p class="timer-text">
+                    Tus 2 entradas en Platea Preferencial están reservadas por <strong class="timer-countdown">07:15
+                        minutos</strong>
+                </p>
+            </div>
+            <span class="timer-badge">RESERVA ACTIVA</span>
+        </section>
+
+        <!-- CONTENEDOR PRINCIPAL DE 2 COLUMNAS -->
+        <div class="payment-layout">
+            <!-- COLUMNA IZQUIERDA: MEDIOS DE PAGO Y DATOS DE TARJETA -->
+            <section class="payment-method-card" aria-label="Elige tu medio de pago">
+                <h2 class="payment-card-title">Elige tu medio de pago</h2>
+
+                <!-- Pestañas de medios de pago (sin enlaces de redirección) -->
+                <ul class="payment-tabs" aria-label="Opciones de medio de pago">
+                    <li class="payment-tab payment-tab-active">
+                        <div class="payment-tab-left">
+                            <figure class="payment-tab-icon">
+                                <img src="../Assets/icon-credit-card.svg" alt="Tarjeta de Crédito o Débito" />
+                            </figure>
+                            <span class="payment-tab-label">Tarjeta de Crédito / Débito</span>
+                        </div>
+                        <span class="payment-tab-check">✓</span>
+                    </li>
+                    <li class="payment-tab">
+                        <div class="payment-tab-left">
+                            <span class="payment-tab-label payment-tab-label-muted">Mercado Pago / Dinero en
+                                cuenta</span>
+                        </div>
+                    </li>
+                    <li class="payment-tab">
+                        <div class="payment-tab-left">
+                            <span class="payment-tab-label payment-tab-label-muted">Transferencia Inmediata</span>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="accepted-brands-row">
+                    <span class="accepted-brands-note">Acreditación inmediata · Un solo pago</span>
+                    <span class="accepted-brands-names">VISA / Mastercard</span>
+                </div>
+
+                <!-- Campos precargados de la tarjeta -->
+                <div class="card-fields-stack">
+                    <div class="payment-field">
+                        <span class="payment-field-label">Número de tarjeta</span>
+                        <div class="payment-field-box">
+                            <span class="payment-field-value">4509 •••• •••• 8842</span>
+                            <div class="payment-field-right">
+                                <span class="visa-badge">VISA</span>
+                                <figure class="payment-check-icon">
+                                    <img src="../Assets/icon-check-circle.svg" alt="Validado" />
+                                </figure>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="payment-field">
+                        <span class="payment-field-label">Titular de la tarjeta</span>
+                        <div class="payment-field-box">
+                            <span class="payment-field-value">DENIS MANSILLA</span>
+                            <figure class="payment-check-icon">
+                                <img src="../Assets/icon-check-circle.svg" alt="Validado" />
+                            </figure>
+                        </div>
+                    </div>
+
+                    <div class="payment-field-row">
+                        <div class="payment-field payment-field-half">
+                            <span class="payment-field-label">Vencimiento</span>
+                            <div class="payment-field-box">
+                                <span class="payment-field-value">08/29</span>
+                                <figure class="payment-check-icon">
+                                    <img src="../Assets/icon-check-circle.svg" alt="Validado" />
+                                </figure>
+                            </div>
+                        </div>
+
+                        <div class="payment-field payment-field-half">
+                            <span class="payment-field-label">CVV</span>
+                            <div class="payment-field-box">
+                                <span class="payment-field-value">•••</span>
+                                <figure class="payment-check-icon">
+                                    <img src="../Assets/icon-check-circle.svg" alt="Validado" />
+                                </figure>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="payment-field">
+                        <span class="payment-field-label">Cuotas</span>
+                        <div class="payment-field-box">
+                            <span class="payment-field-value">1 cuota de $77.000 ARS (Sin interés)</span>
+                            <figure class="payment-check-icon">
+                                <img src="../Assets/icon-check-circle.svg" alt="Validado" />
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Aviso SSL limpio -->
+                <div class="ssl-security-box">
+                    <figure class="ssl-icon">
+                        <img src="../Assets/icon-shield-green.svg" alt="Seguridad SSL" />
+                    </figure>
+                    <div class="ssl-text-col">
+                        <p class="ssl-title">Transacción encriptada bajo normas de seguridad SSL</p>
+                        <p class="ssl-subtitle">Tus datos de tarjeta no se almacenan en PulsoTicket.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- COLUMNA DERECHA: RESUMEN DE COMPRA Y BOTONES DE ACCIÓN -->
+            <aside class="final-review-card" aria-label="Resumen de tu compra">
+                <h2 class="payment-card-title">Resumen de tu compra</h2>
+
+                <div class="review-event-header">
+                    <figure class="review-event-thumb">
+                        <img src="../Assets/card-duki.jpg" alt="Duki Ameri World Tour" />
+                    </figure>
+                    <div class="review-event-details">
+                        <span class="review-category-pill">RECITAL EN VIVO</span>
+                        <h3 class="review-event-title">Duki: Ameri World Tour</h3>
+                        <p class="review-event-meta">Sáb 21 Nov 2026 · 21:00 hs</p>
+                        <p class="review-event-meta">Anfiteatro Central</p>
+                    </div>
+                </div>
+
+                <!-- Bloque de ubicación con enlace a sectores.html -->
+                <div class="review-info-block">
+                    <div class="review-block-top">
+                        <span class="review-block-title">Platea Preferencial · 2 Entradas</span>
+                        <a href="./sectores.html" class="review-edit-link">Cambiar sector o cantidad</a>
+                    </div>
+                    <span class="review-block-mono">Fila 08 · Asientos 14 y 15</span>
+                </div>
+
+                <!-- Bloque de titular con enlace a comprador.html -->
+                <div class="review-info-block">
+                    <div class="review-block-top">
+                        <span class="review-block-title">Denis Mansilla · DNI 42.850.123</span>
+                        <a href="./comprador.html" class="review-edit-link">Editar datos del titular</a>
+                    </div>
+                    <span class="review-block-sub">Envío QR a: denis.mansilla@gmail.com</span>
+                </div>
+
+                <hr class="card-divider" />
+
+                <div class="review-breakdown">
+                    <div class="review-breakdown-row">
+                        <span class="review-breakdown-label">Subtotal (2x Platea Preferencial)</span>
+                        <span class="review-breakdown-val">$70.000</span>
+                    </div>
+                    <div class="review-breakdown-row">
+                        <span class="review-breakdown-label">Cargo por servicio digital</span>
+                        <span class="review-breakdown-val">$7.000</span>
+                    </div>
+                </div>
+
+                <hr class="card-divider" />
+
+                <div class="review-total-row">
+                    <span class="review-total-label">Total a pagar</span>
+                    <span class="review-total-amount">$77.000 ARS</span>
+                </div>
+
+                <!-- Botones de acción apilados verticalmente al 100% -->
+                <div class="payment-actions-stack">
+                    <a href="./confirmacion.html" class="btn btn-primary btn-large">Confirmar y Pagar $77.000 ARS →</a>
+                    <a href="./comprador.html" class="btn btn-secondary btn-regular">← Modificar datos del comprador</a>
+                    <label for="cancel-modal-state" class="btn btn-danger-outline btn-regular">Cancelar compra y liberar
+                        reserva</label>
+                </div>
+
+                <p class="payment-terms-note">
+                    Al confirmar aceptas los términos y condiciones de compra y las normas de ingreso del evento.
+                </p>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Modal 05B: Cancelación de reserva (Integrado en pago.html con CSS puro) -->
+    <div class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-cancel-heading">
+        <div class="modal-dialog">
+            <div class="modal-header-row">
+                <figure class="modal-alert-icon">
+                    <img src="../Assets/icon-triangle-alert.svg" alt="Advertencia de cancelación" />
+                </figure>
+                <h2 id="modal-cancel-heading" class="modal-title">¿Estás seguro de que quieres cancelar tu compra?</h2>
+            </div>
+
+            <p class="modal-description">
+                Si cancelas ahora, se liberarán tus 2 entradas en Platea Preferencial y regresarás a la cartelera
+                principal.
+            </p>
+
+            <div class="modal-actions-row">
+                <label for="cancel-modal-state" class="btn btn-secondary modal-btn">Seguir con mi compra</label>
+                <a href="../index.html" class="btn btn-danger-filled modal-btn">Sí, cancelar reserva</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-identity">
+                <span class="footer-brand">PulsoTicket</span>
+                <p class="footer-copy">© 2026 PulsoTicket · La cultura se vive en primera fila.</p>
+            </div>
+            <ul class="footer-links">
+                <li class="footer-link-item">
+                    <span class="footer-link">Soporte: ayuda@pulsoticket.com</span>
+                </li>
+                <li class="footer-link-item">
+                    <span class="footer-link">Términos y condiciones</span>
+                </li>
+                <li class="footer-link-item">
+                    <span class="footer-link">Privacidad</span>
+                </li>
+            </ul>
+        </div>
+    </footer>
+</body>
+
+</html>

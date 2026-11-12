@@ -1,0 +1,616 @@
+/* =========================================
+   1. ENCABEZADO Y ESTRUCTURA DE 2 COLUMNAS
+   ========================================= */
+.step-header {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.step-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 1.2rem;
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+.step-title {
+    font-family: var(--font-heading);
+    font-size: 3.2rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.0219em;
+    color: var(--text-main);
+}
+
+.step-subtitle {
+    font-family: var(--font-body);
+    font-size: 1.4rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+/* ==========================================================================
+   LAYOUT PRINCIPAL DE 2 COLUMNAS (FLEXBOX)
+   ========================================================================== */
+.sectors-layout {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2.4rem;
+}
+
+.sectors-left-col {
+    width: calc(58.5% - 1.2rem);
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* =========================================
+   2. ESQUEMA GRÁFICO DEL RECINTO
+   ========================================= */
+.venue-map-card {
+    width: 100%;
+    padding: 2.4rem;
+    background-color: var(--bg-card);
+    border: 0.1rem solid var(--border-color);
+    border-radius: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
+.venue-map-header {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.venue-map-title {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.venue-map-subtitle {
+    font-family: var(--font-mono);
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+.venue-stage-plan {
+    width: 100%;
+    padding: 0.8rem 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.stage-box {
+    width: 100%;
+    max-width: 39rem;
+    height: 4.4rem;
+    background-color: var(--bg-main);
+    border: 0.1rem solid var(--text-muted);
+    border-radius: 0.6rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.stage-label {
+    font-family: var(--font-mono);
+    font-size: 1.2rem;
+    font-weight: 500;
+    letter-spacing: 0.1667em;
+    color: var(--text-main);
+}
+
+.zone-block {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2rem;
+    transition: transform 0.15s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.zone-campo {
+    width: 100%;
+    max-width: 44rem;
+    height: 6.6rem;
+    background-color: var(--accent-cyan);
+    border-radius: 0.8rem 0.8rem 1.6rem 1.6rem;
+    cursor: default;
+}
+
+.zone-platea {
+    width: 100%;
+    max-width: 51.4rem;
+    height: 6.6rem;
+    background-color: var(--border-badge-hero);
+    border: 0.3rem solid transparent;
+    border-radius: 0.8rem 0.8rem 2.4rem 2.4rem;
+    cursor: pointer;
+}
+
+.zone-platea:hover {
+    transform: translateY(-0.2rem);
+}
+
+.zone-platea-selected {
+    border-color: var(--text-main);
+    box-shadow: var(--shadow-card-hover);
+    cursor: pointer;
+}
+
+.zone-palco-soldout {
+    width: 100%;
+    max-width: 55.4rem;
+    height: 5rem;
+    background-color: var(--accent-rose);
+    opacity: 0.35;
+    border-radius: 0.8rem 0.8rem 3.2rem 3.2rem;
+    cursor: not-allowed;
+}
+
+.zone-text-dark {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--bg-main);
+}
+
+.zone-text-light {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.zone-selected-count {
+    font-family: var(--font-mono);
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+.zone-text-soldout {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.venue-map-caption {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    font-weight: 400;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+/* =========================================
+   3. FILAS DE SECTORES, BADGES Y CONTADOR (- 0 +)
+   ========================================= */
+.sector-rows-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.sector-row {
+    width: 100%;
+    min-height: 10.4rem;
+    padding: 1.6rem;
+    background-color: var(--bg-card);
+    border: 0.1rem solid var(--border-color);
+    border-radius: 1.2rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.4rem;
+    transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+}
+
+.sector-row:hover {
+    border-color: var(--primary);
+    box-shadow: var(--shadow-card-hover);
+    transform: translateY(-0.2rem);
+}
+
+.sector-row-campo:hover {
+    border-color: var(--accent-cyan);
+}
+
+.sector-row-selected {
+    background-color: var(--bg-badge-hero);
+    border: 0.2rem solid var(--primary);
+}
+
+.sector-row-selected:hover {
+    transform: none;
+}
+
+.sector-row-soldout {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.sector-row-soldout:hover {
+    border-color: var(--border-color);
+    box-shadow: none;
+    transform: none;
+}
+
+.sector-bar {
+    width: 0.5rem;
+    height: 5.6rem;
+    border-radius: 0.3rem;
+    flex-shrink: 0;
+}
+
+.sector-bar-cyan {
+    background-color: var(--accent-cyan);
+}
+
+.sector-bar-violet {
+    background-color: var(--border-badge-hero);
+}
+
+.sector-bar-rose {
+    background-color: var(--accent-rose);
+}
+
+.sector-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.sector-info-link {
+    cursor: pointer;
+}
+
+.sector-row-title {
+    font-family: var(--font-body);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.sector-row-type {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: var(--text-muted);
+}
+
+.sector-row-price {
+    font-family: var(--font-mono);
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+/* ==========================================================================
+   BADGES / PÍLDORAS INFORMATIVAS (NO BOTONES)
+   ========================================================================== */
+.status-pill {
+    padding: 0.6rem 1.2rem;
+    border-radius: 99.9rem;
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: 0.04rem;
+    text-transform: uppercase;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    cursor: default;
+    white-space: nowrap;
+}
+
+.status-pill-available {
+    background-color: var(--state-success-soft);
+    border: 0.1rem solid var(--state-success);
+    color: var(--state-success);
+}
+
+.status-pill-selected {
+    background-color: var(--primary-soft);
+    border: 0.1rem solid var(--primary);
+    color: var(--text-primary-light);
+}
+
+.status-pill-soldout {
+    background-color: var(--state-error-soft);
+    border: 0.1rem solid var(--state-error);
+    color: var(--state-error);
+}
+
+/* ==========================================================================
+   SELECTOR DE CANTIDAD (- 0 +)
+   ========================================================================== */
+.qty-control {
+    height: 3.6rem;
+    background-color: var(--bg-main);
+    border: 0.1rem solid var(--border-color);
+    border-radius: 0.8rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.qty-btn {
+    width: 3.2rem;
+    height: 3.6rem;
+    font-family: var(--font-body);
+    font-size: 1.8rem;
+    font-weight: 400;
+    color: var(--text-main);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.qty-btn:hover {
+    color: var(--primary);
+}
+
+.qty-btn-muted {
+    color: var(--text-muted);
+    cursor: default;
+}
+
+.qty-btn-muted:hover {
+    color: var(--text-muted);
+}
+
+.qty-value {
+    min-width: 2rem;
+    font-family: var(--font-mono);
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+    color: var(--text-main);
+}
+
+/* =========================================
+   4. COLUMNA DERECHA: RESUMEN DE SELECCIÓN
+   ========================================= */
+.summary-card {
+    width: calc(41.5% - 1.2rem);
+    padding: 2.8rem;
+    background-color: var(--bg-card);
+    border: 0.1rem solid var(--border-color);
+    border-radius: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+}
+
+.summary-title {
+    font-family: var(--font-heading);
+    font-size: 2.4rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.0292em;
+    color: var(--text-main);
+}
+
+.summary-event-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.summary-event-name {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+    color: var(--text-main);
+    margin-bottom: 0.4rem;
+}
+
+.summary-event-meta {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+.summary-empty-state {
+    padding: 2rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.4rem;
+}
+
+.summary-empty-icon {
+    width: 3.2rem;
+    height: 3.2rem;
+}
+
+.summary-empty-icon img {
+    width: 3.2rem;
+    height: 3.2rem;
+}
+
+.summary-empty-title {
+    font-family: var(--font-body);
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--text-main);
+}
+
+.summary-empty-text {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--text-muted);
+}
+
+.summary-selected-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.2rem;
+}
+
+.summary-selected-box .status-pill {
+    align-self: flex-start;
+}
+
+.summary-sector-name {
+    font-family: var(--font-body);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.summary-sector-calc {
+    font-family: var(--font-mono);
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+.summary-total-row {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.summary-total-label {
+    font-family: var(--font-body);
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--text-main);
+}
+
+.summary-total-amount {
+    font-family: var(--font-mono);
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.summary-service-note {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+.summary-safe-badge {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.safe-icon {
+    width: 1.6rem;
+    height: 1.6rem;
+    flex-shrink: 0;
+}
+
+.safe-icon img {
+    width: 1.6rem;
+    height: 1.6rem;
+}
+
+.safe-text {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: var(--text-muted);
+}
+
+/* =========================================
+   DISEÑO RESPONSIVE (TABLET Y CELULAR)
+   ========================================= */
+/* Apilado de mapa/sectores y tarjeta de resumen en Tablet */
+@media (max-width: 1024px) {
+    .sectors-layout {
+        flex-direction: column;
+    }
+
+    .sectors-left-col,
+    .summary-card {
+        width: 100%;
+    }
+}
+
+/* Adaptación de filas de sectores y controles de cantidad en Celular */
+@media (max-width: 768px) {
+    .step-title {
+        font-size: 2.6rem;
+    }
+
+    .venue-stage-plan {
+        padding: 0.8rem 0;
+    }
+
+    .zone-platea {
+        flex-direction: column;
+        gap: 0.4rem;
+    }
+
+    .sector-row {
+        flex-wrap: wrap;
+        height: auto;
+    }
+
+    .sector-info {
+        flex: 1 1 calc(100% - 3rem);
+    }
+
+    .status-pill {
+        margin-left: 1.9rem;
+    }
+
+    .qty-control {
+        margin-left: auto;
+    }
+
+    .summary-card {
+        padding: 2rem;
+    }
+
+    .summary-total-amount {
+        font-size: 2.2rem;
+    }
+}
+

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Plataforma de venta de entradas digitales para eventos culturales PulsoTicket" />
+    <meta name="robots" content="index, follow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulsoTicket - Selección de Entradas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/sectores.css" />
+</head>
+<body>
+    <!-- CABECERA Y NAVEGACIÓN PRINCIPAL -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="../index.html" class="brand">
+                <figure class="brand-isotipo">
+                    <img src="../Assets/icon-logo.svg" alt="Isotipo PulsoTicket" />
+                </figure>
+                <span class="brand-name">pulsoticket</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="../index.html" class="nav-link nav-link-active">Cartelera</a>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-link">Recitales</span>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-link">Teatro</span>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-link">Conferencias</span>
+                    </li>
+                </ul>
+                <span class="btn btn-secondary">Mis Entradas / Ayuda</span>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="breadcrumb-nav" aria-label="Volver al detalle">
+            <a href="./detalle.html" class="breadcrumb-link">← Volver al detalle</a>
+        </nav>
+
+        <!-- STEPPER DE PROGRESO: PASO 1 ACTIVO -->
+        <nav class="stepper" aria-label="Progreso de compra">
+            <ul class="stepper-list">
+                <li class="stepper-item stepper-item-active">
+                    <span class="stepper-circle">1</span>
+                    <span class="stepper-label">Selección</span>
+                    <span class="stepper-line"></span>
+                </li>
+                <li class="stepper-item">
+                    <span class="stepper-circle">2</span>
+                    <span class="stepper-label">Comprador</span>
+                    <span class="stepper-line"></span>
+                </li>
+                <li class="stepper-item">
+                    <span class="stepper-circle">3</span>
+                    <span class="stepper-label">Pago</span>
+                    <span class="stepper-line"></span>
+                </li>
+                <li class="stepper-item">
+                    <span class="stepper-circle">4</span>
+                    <span class="stepper-label">Entrada Digital</span>
+                </li>
+            </ul>
+        </nav>
+
+        <section class="step-header">
+            <span class="step-eyebrow">DUKI: AMERI WORLD TOUR · 21 NOV 2026</span>
+            <h1 class="step-title">Elige dónde vivirlo.</h1>
+            <p class="step-subtitle">Selecciona un sector y la cantidad de entradas para tu próxima gran noche.</p>
+        </section>
+
+        <!-- CONTENEDOR PRINCIPAL DE 2 COLUMNAS -->
+        <div class="sectors-layout">
+            <!-- COLUMNA IZQUIERDA: MAPA DEL RECINTO Y LISTADO DE SECTORES -->
+            <div class="sectors-left-col">
+                <section class="venue-map-card" aria-label="Esquema del recinto">
+                    <div class="venue-map-header">
+                        <h2 class="venue-map-title">Anfiteatro Central</h2>
+                        <span class="venue-map-subtitle">ESQUEMA DEL RECINTO</span>
+                    </div>
+
+                    <div class="venue-stage-plan">
+                        <div class="stage-box">
+                            <span class="stage-label">ESCENARIO PRINCIPAL</span>
+                        </div>
+
+                        <div class="zone-block zone-campo">
+                            <span class="zone-text-dark">CAMPO DELANTERO</span>
+                        </div>
+
+                        <a href="./sectores-vacio.html" class="zone-block zone-platea zone-platea-selected">
+                            <span class="zone-text-light">PLATEA PREFERENCIAL</span>
+                            <span class="zone-selected-count">✓ 2 ENTRADAS</span>
+                        </a>
+
+                        <div class="zone-block zone-palco-soldout" aria-disabled="true">
+                            <span class="zone-text-soldout">PALCO VIP · AGOTADO</span>
+                        </div>
+                    </div>
+
+                    <p class="venue-map-caption">Mapa orientativo · Selecciona tu sector en el listado inferior</p>
+                </section>
+
+                <section class="sector-rows-list" aria-label="Listado de sectores">
+                    <!-- Fila 1: Campo Delantero -->
+                    <article class="sector-row sector-row-campo">
+                        <span class="sector-bar sector-bar-cyan"></span>
+                        <div class="sector-info">
+                            <h3 class="sector-row-title">Campo Delantero</h3>
+                            <span class="sector-row-type">De pie</span>
+                            <span class="sector-row-price">$30.000 c/u</span>
+                        </div>
+                        <span class="status-pill status-pill-available">Disponible</span>
+                        <div class="qty-control" aria-label="Cantidad Campo Delantero">
+                            <span class="qty-btn qty-btn-muted" aria-disabled="true">−</span>
+                            <span class="qty-value">0</span>
+                            <span class="qty-btn">+</span>
+                        </div>
+                    </article>
+
+                    <!-- Fila 2: Platea Preferencial (Seleccionado) -->
+                    <article class="sector-row sector-row-selected">
+                        <span class="sector-bar sector-bar-violet"></span>
+                        <div class="sector-info">
+                            <h3 class="sector-row-title">Platea Preferencial</h3>
+                            <span class="sector-row-type">Butacas numeradas</span>
+                            <span class="sector-row-price">$35.000 c/u</span>
+                        </div>
+                        <span class="status-pill status-pill-selected">Seleccionado</span>
+                        <div class="qty-control" aria-label="Cantidad Platea Preferencial">
+                            <a href="./sectores-vacio.html" class="qty-btn" aria-label="Quitar Platea Preferencial">−</a>
+                            <span class="qty-value">2</span>
+                            <span class="qty-btn">+</span>
+                        </div>
+                    </article>
+
+                    <!-- Fila 3: Palco VIP (Agotado) -->
+                    <article class="sector-row sector-row-soldout">
+                        <span class="sector-bar sector-bar-rose"></span>
+                        <div class="sector-info">
+                            <h3 class="sector-row-title">Palco VIP</h3>
+                            <span class="sector-row-type">Catering incluido</span>
+                            <span class="sector-row-price">$50.000 c/u</span>
+                        </div>
+                        <span class="status-pill status-pill-soldout">SECTOR AGOTADO</span>
+                    </article>
+                </section>
+            </div>
+
+            <!-- COLUMNA DERECHA: RESUMEN DE COMPRA (2 ENTRADAS SELECCIONADAS) -->
+            <aside class="summary-card" aria-label="Resumen de tu Selección">
+                <h2 class="summary-title">Resumen de tu Selección</h2>
+
+                <div class="summary-event-info">
+                    <h3 class="summary-event-name">Duki: Ameri World Tour</h3>
+                    <p class="summary-event-meta">Sáb 21 Nov 2026 · 21:00 hs</p>
+                    <p class="summary-event-meta">Anfiteatro Central</p>
+                </div>
+
+                <hr class="card-divider" />
+
+                <div class="summary-selected-box">
+                    <span class="status-pill status-pill-selected">2 ENTRADAS SELECCIONADAS</span>
+                    <p class="summary-sector-name">Platea Preferencial (Butacas Numeradas)</p>
+                    <p class="summary-sector-calc">2 entradas x $35.000 ARS</p>
+                </div>
+
+                <hr class="card-divider" />
+
+                <div class="summary-total-row">
+                    <span class="summary-total-label">Subtotal</span>
+                    <span class="summary-total-amount">$70.000 ARS</span>
+                </div>
+
+                <p class="summary-service-note">
+                    El cargo por servicio digital se calcula y detalla en el próximo paso, antes de confirmar tu pago.
+                </p>
+
+                <a href="./comprador-error.html" class="btn btn-primary btn-large">Continuar a Datos del Comprador →</a>
+                <a href="./sectores-vacio.html" class="btn btn-secondary btn-regular">Limpiar selección</a>
+
+                <div class="summary-safe-badge">
+                    <figure class="safe-icon">
+                        <img src="../Assets/icon-shield-check.svg" alt="Compra segura" />
+                    </figure>
+                    <span class="safe-text">Tus entradas, siempre en formato digital.</span>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-identity">
+                <span class="footer-brand">PulsoTicket</span>
+                <p class="footer-copy">© 2026 PulsoTicket · La cultura se vive en primera fila.</p>
+            </div>
+            <ul class="footer-links">
+                <li class="footer-link-item">
+                    <a href="mailto:ayuda@pulsoticket.com" class="footer-link">Soporte: ayuda@pulsoticket.com</a>
+                </li>
+                <li class="footer-link-item">
+                    <a href="#terminos" class="footer-link">Términos y condiciones</a>
+                </li>
+                <li class="footer-link-item">
+                    <a href="#privacidad" class="footer-link">Privacidad</a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
+

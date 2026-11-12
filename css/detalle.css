@@ -1,0 +1,372 @@
+/* =========================================
+   1. ESTRUCTURA PRINCIPAL Y COLUMNA IZQUIERDA
+   ========================================= */
+.breadcrumb-nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.breadcrumb-link {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-muted);
+    transition: color 0.2s ease;
+}
+
+.breadcrumb-link:hover,
+.breadcrumb-link:focus {
+    color: var(--text-main);
+}
+
+.detail-layout {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2.4rem;
+}
+
+.detail-main-col {
+    width: calc(66% - 1.2rem);
+    display: flex;
+    flex-direction: column;
+    gap: 2.8rem;
+}
+
+.detail-banner {
+    width: 100%;
+    height: 31rem;
+    border-radius: 1.6rem;
+    overflow: hidden;
+    background-color: var(--bg-card);
+}
+
+.detail-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.detail-intro {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
+.detail-badges {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.detail-tag {
+    padding: 0.6rem 1.4rem;
+    border-radius: 99.9rem;
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    cursor: default;
+}
+
+.detail-tag-primary {
+    background-color: var(--primary-soft);
+    border: 0.1rem solid var(--primary);
+    color: var(--text-primary-light);
+}
+
+.detail-tag-dark {
+    background-color: var(--muted-soft);
+    border: 0.1rem solid var(--border-color);
+    color: var(--text-muted);
+}
+
+.detail-title {
+    font-family: var(--font-heading);
+    font-size: 3.6rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.0194em;
+    color: var(--text-main);
+}
+
+.detail-description {
+    font-family: var(--font-body);
+    font-size: 1.6rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+/* Tarjeta de información de fecha, horarios y recinto */
+.detail-info-card {
+    width: 100%;
+    padding: 2.4rem;
+    background-color: var(--bg-card);
+    border: 0.1rem solid var(--border-color);
+    border-radius: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+}
+
+.detail-section-title {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+    color: var(--text-main);
+}
+
+.detail-meta-row {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2.4rem;
+}
+
+.detail-meta-item {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1.2rem;
+}
+
+.detail-meta-icon {
+    width: 2rem;
+    height: 2rem;
+    flex-shrink: 0;
+}
+
+.detail-meta-icon img {
+    width: 2rem;
+    height: 2rem;
+}
+
+.detail-meta-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.detail-meta-label {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+.detail-meta-value {
+    font-family: var(--font-body);
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--text-main);
+}
+
+.detail-security-section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.security-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.security-item {
+    font-family: var(--font-body);
+    font-size: 1.4rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+/* =========================================
+   2. COLUMNA DERECHA: PRECIOS POR SECTOR Y COMPRA
+   ========================================= */
+.detail-sidebar-card {
+    width: calc(34% - 1.2rem);
+    padding: 2.4rem;
+    background-color: var(--bg-card);
+    border: 0.1rem solid var(--primary);
+    border-radius: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+}
+
+.sidebar-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 1.1rem;
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+.sidebar-title {
+    font-family: var(--font-heading);
+    font-size: 2.4rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.0292em;
+    color: var(--text-main);
+}
+
+.sector-price-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.sector-price-item {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.sector-label-row {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.sector-dot {
+    width: 0.7rem;
+    height: 0.7rem;
+    border-radius: 0.2rem;
+    flex-shrink: 0;
+}
+
+.sector-dot-cyan {
+    background-color: var(--accent-cyan);
+}
+
+.sector-dot-violet {
+    background-color: var(--border-badge-hero);
+}
+
+.sector-dot-rose {
+    background-color: var(--accent-rose);
+}
+
+.sector-name {
+    font-family: var(--font-body);
+    font-size: 1.4rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-main);
+}
+
+.sector-amount-row {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sector-price {
+    font-family: var(--font-mono);
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.sector-price-muted {
+    color: var(--text-muted);
+}
+
+.sector-unit {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+.sector-badge-soldout {
+    padding: 0.6rem 1rem;
+    background-color: var(--state-error-soft);
+    border-radius: 0.6rem;
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--state-error);
+}
+
+.sidebar-live-status {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--state-success);
+}
+
+.sidebar-legal-note {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 1.5;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+/* =========================================
+   DISEÑO RESPONSIVE (TABLET Y CELULAR)
+   ========================================= */
+/* Apilado de las 2 columnas al 100% del ancho en Tablet */
+@media (max-width: 1024px) {
+    .detail-layout {
+        flex-direction: column;
+    }
+
+    .detail-main-col,
+    .detail-sidebar-card {
+        width: 100%;
+    }
+}
+
+/* Ajuste de altura de banner y metadatos en 1 columna para Celular */
+@media (max-width: 768px) {
+    .detail-banner {
+        height: 22rem;
+    }
+
+    .detail-banner img {
+        object-position: 80% center;
+    }
+
+    .detail-title {
+        font-size: 2.8rem;
+    }
+
+    .detail-meta-row {
+        flex-direction: column;
+        gap: 1.6rem;
+    }
+}
+

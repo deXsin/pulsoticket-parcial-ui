@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Plataforma de venta de entradas digitales para eventos culturales PulsoTicket" />
+    <meta name="robots" content="index, follow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulsoTicket - Compra Confirmada</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/confirmacion.css" />
+</head>
+<body>
+    <!-- CABECERA Y NAVEGACIÓN PRINCIPAL -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="../index.html" class="brand">
+                <figure class="brand-isotipo">
+                    <img src="../Assets/icon-logo.svg" alt="Isotipo PulsoTicket" />
+                </figure>
+                <span class="brand-name">pulsoticket</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="../index.html" class="nav-link nav-link-active">Cartelera</a>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-link">Recitales</span>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-link">Teatro</span>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-link">Conferencias</span>
+                    </li>
+                </ul>
+                <span class="btn btn-secondary">Mis Entradas / Ayuda</span>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- STEPPER DE PROGRESO: PASO 4 ACTIVO (SIN ENLACES DE RETORNO) -->
+        <nav class="stepper" aria-label="Progreso de compra completado">
+            <ul class="stepper-list">
+                <li class="stepper-item stepper-item-done">
+                    <span class="stepper-circle">✓</span>
+                    <span class="stepper-label">Selección</span>
+                    <span class="stepper-line"></span>
+                </li>
+                <li class="stepper-item stepper-item-done">
+                    <span class="stepper-circle">✓</span>
+                    <span class="stepper-label">Comprador</span>
+                    <span class="stepper-line"></span>
+                </li>
+                <li class="stepper-item stepper-item-done">
+                    <span class="stepper-circle">✓</span>
+                    <span class="stepper-label">Pago</span>
+                    <span class="stepper-line"></span>
+                </li>
+                <li class="stepper-item stepper-item-active">
+                    <span class="stepper-circle">4</span>
+                    <span class="stepper-label">Entrada Digital</span>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Bloque central de confirmación de compra -->
+        <section class="confirmation-wrapper" aria-label="Comprobante de compra aprobada">
+            <article class="confirmation-card">
+                <!-- Ícono grande de confirmación en verde -->
+                <div class="confirm-icon-circle">
+                    <figure class="confirm-icon-fig">
+                        <img src="../Assets/icon-check-large.svg" alt="Confirmación de pago aprobado" />
+                    </figure>
+                </div>
+
+                <!-- Mensaje principal de éxito minimalista -->
+                <div class="confirm-heading-group">
+                    <h1 class="confirm-title">¡Pago aprobado y compra confirmada!</h1>
+                    <p class="confirm-subtitle">
+                        Hemos enviado el comprobante oficial y los pases a tu correo electrónico. Ya puedes visualizar y descargar tu entrada digital.
+                    </p>
+                    <p class="confirm-email-text">denis.mansilla@gmail.com</p>
+                </div>
+
+                <!-- Tarjeta de resumen de la orden -->
+                <div class="order-receipt-card">
+                    <!-- Miniatura y datos principales del evento -->
+                    <div class="order-event-header">
+                        <figure class="order-event-thumb">
+                            <img src="../Assets/card-duki.jpg" alt="Duki Ameri World Tour" />
+                        </figure>
+                        <div class="order-event-meta">
+                            <span class="order-event-eyebrow">ESPECTÁCULO CONFIRMADO</span>
+                            <h2 class="order-event-title">Duki: Ameri World Tour</h2>
+                            <p class="order-event-info">Sáb 21 Nov 2026 · 21:00 hs · Anfiteatro Central</p>
+                        </div>
+                    </div>
+
+                    <div class="receipt-divider"></div>
+
+                    <!-- Código y estado de operación -->
+                    <div class="receipt-top-row">
+                        <div class="receipt-code-col">
+                            <span class="receipt-label">CÓDIGO DE OPERACIÓN</span>
+                            <span class="receipt-code-value">#PT-2026-8842</span>
+                        </div>
+                        <div class="receipt-status-col">
+                            <span class="receipt-label">ESTADO</span>
+                            <span class="receipt-status-approved">APROBADO</span>
+                        </div>
+                    </div>
+
+                    <div class="receipt-divider"></div>
+
+                    <!-- Grilla Flexbox de detalles de la compra -->
+                    <div class="receipt-details-flex">
+                        <div class="receipt-detail-item">
+                            <span class="receipt-label">UBICACIÓN Y CANTIDAD</span>
+                            <span class="receipt-value">Platea Preferencial · 2 Entradas</span>
+                            <span class="receipt-subvalue">Fila 08 · Asientos 14 y 15</span>
+                        </div>
+
+                        <div class="receipt-detail-item">
+                            <span class="receipt-label">DATOS DEL TITULAR</span>
+                            <span class="receipt-value">Denis Mansilla</span>
+                            <span class="receipt-subvalue">DNI 42.850.123</span>
+                        </div>
+
+                        <div class="receipt-detail-item">
+                            <span class="receipt-label">MEDIO DE PAGO</span>
+                            <span class="receipt-value">Visa terminada en 8842</span>
+                            <span class="receipt-subvalue">Pago en 1 cuota · $77.000 ARS</span>
+                        </div>
+
+                        <div class="receipt-detail-item">
+                            <span class="receipt-label">RECINTO</span>
+                            <span class="receipt-value">Anfiteatro Central</span>
+                            <span class="receipt-subvalue">Av. Belgrano 450 · Puerta B</span>
+                        </div>
+                    </div>
+
+                    <div class="receipt-divider"></div>
+
+                    <!-- Total abonado -->
+                    <div class="receipt-total-row">
+                        <span class="receipt-total-label">TOTAL ABONADO</span>
+                        <span class="receipt-total-amount">$77.000 ARS</span>
+                    </div>
+                </div>
+
+                <!-- Botones de acción inferiores -->
+                <div class="confirm-actions">
+                    <a href="./ticket.html" class="btn btn-primary btn-confirm-main">
+                        Ver mi Entrada Digital (QR) →
+                    </a>
+                    <a href="../index.html" class="btn btn-secondary btn-confirm-alt">
+                        Volver a la Cartelera Principal
+                    </a>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="footer-title">PulsoTicket</span>
+                <p class="footer-copy">© 2026 PulsoTicket · La cultura se vive en primera fila.</p>
+            </div>
+            <ul class="footer-links">
+                <li><span class="footer-link">Soporte: ayuda@pulsoticket.com</span></li>
+                <li><span class="footer-link">Términos y condiciones</span></li>
+                <li><span class="footer-link">Privacidad</span></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
+

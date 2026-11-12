@@ -1,0 +1,331 @@
+/* =========================================
+   1. TARJETA CENTRAL DE COMPRA CONFIRMADA
+   ========================================= */
+
+.confirmation-wrapper {
+    width: 100%;
+    padding: 1.6rem 0 2.4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.confirmation-card {
+    width: 100%;
+    max-width: 68rem;
+    padding: 4rem;
+    background-color: var(--bg-card);
+    border: 0.1rem solid var(--border-color);
+    border-top: 0.4rem solid var(--state-success);
+    border-radius: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.4rem;
+}
+
+/* Ícono circular verde de éxito */
+.confirm-icon-circle {
+    width: 8rem;
+    height: 8rem;
+    border-radius: 10rem;
+    background-color: var(--state-success-soft);
+    border: 0.1rem solid var(--state-success);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.confirm-icon-fig {
+    width: 4rem;
+    height: 4rem;
+}
+
+.confirm-icon-fig img {
+    width: 4rem;
+    height: 4rem;
+}
+
+/* Encabezado y aviso de envío por email */
+.confirm-heading-group {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.6rem;
+    text-align: center;
+}
+
+.confirm-title {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.023em;
+    color: var(--text-main);
+}
+
+.confirm-subtitle {
+    max-width: 56rem;
+    font-family: var(--font-body);
+    font-size: 1.5rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+.confirm-email-text {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-main);
+}
+
+/* =========================================
+   2. RECIBO DE OPERACIÓN Y DETALLES FLEXBOX
+   ========================================= */
+.order-receipt-card {
+    width: 100%;
+    padding: 2.4rem;
+    background-color: var(--bg-main);
+    border: 0.1rem solid var(--border-color);
+    border-radius: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2rem;
+}
+
+.order-event-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.6rem;
+}
+
+.order-event-thumb {
+    width: 7.6rem;
+    height: 7.6rem;
+    border-radius: 0.8rem;
+    overflow: hidden;
+    flex-shrink: 0;
+    border: 0.1rem solid var(--border-color);
+}
+
+.order-event-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.order-event-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.order-event-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--accent-date);
+    letter-spacing: 0.04em;
+}
+
+.order-event-title {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 800;
+    line-height: 1.25;
+    color: var(--text-main);
+}
+
+.order-event-info {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--text-muted);
+}
+
+.receipt-divider {
+    width: 100%;
+    height: 0.1rem;
+    background-color: var(--border-color);
+}
+
+/* Fila superior: Código de operación + Estado */
+.receipt-top-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.6rem;
+}
+
+.receipt-code-col,
+.receipt-status-col {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.receipt-status-col {
+    align-items: flex-end;
+}
+
+.receipt-label {
+    font-family: var(--font-mono);
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    letter-spacing: 0.03em;
+}
+
+.receipt-code-value {
+    font-family: var(--font-mono);
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.receipt-status-approved {
+    font-family: var(--font-mono);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--state-success);
+    text-transform: uppercase;
+}
+
+/* Grilla de metadatos con Flexbox (display: flex; flex-wrap: wrap) */
+.receipt-details-flex {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.receipt-detail-item {
+    flex: 1 1 calc(50% - 1rem);
+    min-width: 22rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.receipt-value {
+    font-family: var(--font-mono);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.receipt-subvalue {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--text-muted);
+}
+
+/* Total abonado */
+.receipt-total-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.6rem;
+}
+
+.receipt-total-label {
+    font-family: var(--font-mono);
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+.receipt-total-amount {
+    font-family: var(--font-mono);
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+/* Botones de acción */
+.confirm-actions {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.2rem;
+}
+
+.btn-confirm-main {
+    width: 100%;
+    height: 5.6rem;
+    font-size: 1.5rem;
+}
+
+.btn-confirm-alt {
+    width: 100%;
+    height: 4.8rem;
+}
+
+/* =========================================
+   DISEÑO RESPONSIVE (TABLET Y CELULAR)
+   ========================================= */
+/* Ajuste de ancho de la tarjeta de confirmación en Tablet */
+@media (max-width: 1024px) {
+    .confirmation-card {
+        max-width: 100%;
+        padding: 3.2rem 2.4rem;
+    }
+}
+
+/* Apilado a 1 columna de metadatos y recibo en Celular */
+@media (max-width: 768px) {
+    .confirmation-card {
+        padding: 2.4rem 1.6rem;
+    }
+
+    .confirm-title {
+        font-size: 2.4rem;
+    }
+
+    .order-receipt-card {
+        padding: 1.8rem 1.6rem;
+    }
+
+    .order-event-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .receipt-top-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .receipt-status-col {
+        align-items: flex-start;
+    }
+
+    .receipt-details-flex {
+        flex-direction: column;
+        gap: 1.6rem;
+    }
+
+    .receipt-detail-item {
+        flex: 1 1 100%;
+        min-width: 100%;
+    }
+
+    .receipt-total-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.6rem;
+    }
+}
+
