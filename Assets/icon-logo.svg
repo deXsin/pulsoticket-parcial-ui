@@ -1,3 +1,22 @@
-<svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M1.83258 9.16667V11.9167M5.49954 5.5V15.5833M9.1665 2.75V19.25M12.8335 7.33333V13.75M16.5004 4.58333V16.5M20.1674 9.16667V11.9167" stroke-width="1.7" stroke-linecap="round" stroke="#F8FAFC"/>
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pulsoGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="60%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="6" y1="18" x2="30" y2="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="70%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#67E8F9"/>
+    </linearGradient>
+  </defs>
+  <!-- Fondo de insignia con borde sutil -->
+  <rect x="1" y="1" width="34" height="34" rx="9" fill="url(#pulsoGrad)" stroke="#C4B5FD" stroke-opacity="0.35" stroke-width="1.2"/>
+  <!-- Silueta interior de ticket con muescas laterales -->
+  <path d="M6.5 11C6.5 9.89543 7.39543 9 8.5 9H27.5C28.6046 9 29.5 9.89543 29.5 11V14.8C28.1193 14.8 27 15.9193 27 17.3V18.7C27 20.0807 28.1193 21.2 29.5 21.2V25C29.5 26.1046 28.6046 27 27.5 27H8.5C7.39543 27 6.5 26.1046 6.5 25V21.2C7.88071 21.2 9 20.0807 9 18.7V17.3C9 15.9193 7.88071 14.8 6.5 14.8V11Z" fill="#0B0F19" fill-opacity="0.32" stroke="#F8FAFC" stroke-opacity="0.28" stroke-width="1.1"/>
+  <!-- Onda de pulso sonoro central -->
+  <path d="M10.5 18H12.5L14.2 13.5L16.8 22.8L19.4 11.5L21.8 21.2L23.5 16.2L24.8 18H26" stroke="url(#waveGrad)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Punto de pulso activo -->
+  <circle cx="26" cy="18" r="1.4" fill="#06B6D4"/>
 </svg>
