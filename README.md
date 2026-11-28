@@ -1,6 +1,6 @@
-#  PulsoTicket — Plataforma de Venta de Entradas para Eventos Culturales
+#  PulsoTicket — Plataforma Dinámica de Venta de Entradas para Eventos Culturales
 
-**Asignatura:** Interfaz de Usuario — Segundo Parcial (Caso de Estudio N° 5)  
+**Asignatura:** Interfaz de Usuario — Examen Final: Evolución, Dinamismo y Validación con Usuarios (Caso N° 5)  
 **Estudiante:** Denis Mansilla  
 **Carrera:** Tecnicatura Superior en Desarrollo de Software (CENT N° 35)  
 **Año:** 2026  
@@ -9,37 +9,31 @@
 
 ##  1. Enlaces de Entrega
 
-* **Proyecto en Figma (Lienzo y Sistema de Diseño):** [Ver archivo en Figma](https://www.figma.com/design/tYRYfYinXc5Cvmzl6OJjka/Parcial-N%C2%B02---Interfaz-dde-Usuairo---pulsoticket?node-id=9-13157&t=kPvtSlMTHi0HW9kD-1)
+* **Proyecto en Figma (Lienzo, Sistema de Diseño Actualizado y Modales):** [Ver archivo en Figma](https://www.figma.com/design/tYRYfYinXc5Cvmzl6OJjka/Parcial-N%C2%B02---Interfaz-dde-Usuairo---pulsoticket?node-id=9-13157&t=kPvtSlMTHi0HW9kD-1)
 * **Prototipo Interactivo en Figma:** [Ver archivo en Figma](https://www.figma.com/proto/tYRYfYinXc5Cvmzl6OJjka/Parcial-N%C2%B02---Interfaz-dde-Usuairo---pulsoticket?node-id=9-13157&t=K9hAISlBolhk7P4D-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=9%3A13157)
 * **Repositorio de GitHub:** [Ver en GitHub](https://github.com/deXsin/pulsoticket-parcial-ui)
 * **Sitio Web Desplegado (GitHub Pages):** [Ver en GitHub Pages](https://dexsin.github.io/pulsoticket-parcial-ui/)
 
 ---
 
-##  2. Arquitectura de Carpetas y Archivos
+##  2. Arquitectura de Carpetas y Archivos (Evolución Examen Final)
 
-El proyecto fue maquetado aplicando **HTML5 semántico** y **CSS3 puro**, utilizando exclusivamente **Flexbox (`display: flex`)** para todas las grillas y alineaciones, variables globales en `:root`, unidades relativas (`rem` con base `font-size: 62.5%`), imágenes semánticas dentro de etiquetas `<figure>` y diseño **Responsive** para Escritorio, Tablet y Móvil, sin uso de JavaScript, CSS Grid ni estilos en línea:
+El proyecto evolucionó de una maqueta estática a una **aplicación web dinámica del lado del cliente**, manteniendo **HTML5 semántico**, **CSS3 modular con Flexbox (`display: flex`)**, variables `:root`, unidades relativas (`rem`), **datos reales consumidos desde JSON (`./data/eventos.json`)**, **dinamismo completo con JavaScript (`./js/`)**, nuevo logotipo vectorial propio y persistencia de órdenes en `sessionStorage` y `localStorage`:
 
-* `./index.html` — **Pantalla 01:** Inicio, cartelera de eventos, buscador y filtros.
-* `./html/` — **Vistas secundarias del flujo de navegación:**
-  * `./html/detalle.html` — **Pantalla 02:** Detalle del recital de Duki, información del recinto y precios.
-  * `./html/sectores-vacio.html` — **Pantalla 03A:** Selección de ubicaciones en estado inicial vacío (`$0 ARS`).
-  * `./html/sectores.html` — **Pantalla 03:** Selección activa (`2 Entradas en Platea Preferencial · $70.000 ARS`).
-  * `./html/comprador-error.html` — **Pantalla 04:** Formulario de datos del titular con validación de error en correo electrónico.
-  * `./html/comprador.html` — **Pantalla 04B:** Formulario de datos del titular validado correctamente.
-  * `./html/pago.html` — **Pantallas 05 y 05B:** Resumen final de compra, medios de pago y modal interactivo de cancelación integrado con CSS puro.
-  * `./html/confirmacion.html` — **Pantalla 06:** Comprobante de pago aprobado (`Orden #PT-2026-8842`).
-  * `./html/ticket.html` — **Pantalla 07:** Entrada digital lista para escanear en el ingreso con código QR (`ID: PT-DUKI-0412`).
-* `./css/` — **Hojas de estilo modulares (con sus respectivas `@media` queries):**
-  * `./css/style.css` — Reset universal, variables `:root`, tipografía, `<header>`, `<footer>`, botones globales, banner de temporizador y barra de progreso (`.stepper`).
-  * `./css/index.css` — Estilos de la Pantalla 01.
-  * `./css/detalle.css` — Estilos de la Pantalla 02.
-  * `./css/sectores.css` — Estilos compartidos de las Pantallas 03A y 03.
-  * `./css/comprador.css` — Estilos compartidos de las Pantallas 04 y 04B.
-  * `./css/pago.css` — Estilos de la Pantalla 05 y del modal de cancelación 05B.
-  * `./css/confirmacion.css` — Estilos de la Pantalla 06.
-  * `./css/ticket.css` — Estilos de la Pantalla 07.
-* `./Assets/` — Recursos gráficos optimizados (banners, portadas de eventos y código QR).
+* `./index.html` — **Pantalla 01:** Inicio, cartelera de eventos renderizada desde JSON, buscador en tiempo real, filtros combinados y modal global **"Mis Entradas Digitales y Ayuda" (01B)**.
+* `./data/eventos.json` — **Base de datos JSON:** Catálogo estructurado con 6 espectáculos culturales reales, recintos, reglas de acceso y sectores con precios y cupos disponibles.
+* `./js/` — **Módulos JavaScript del lado del cliente:**
+  * `./js/store.js` — Motor central de carga JSON (`fetch`), cálculo de tarifas (subtotal + 10% de cargo por servicio), persistencia en `sessionStorage`/`localStorage`, temporizador real de reserva (`10:00` → `00:00` con modal de expiración) y centro de usuario **"Mis Entradas / Ayuda"**.
+  * `./js/index.js` — Renderizado dinámico de Hero Banner y tarjetas, buscador instantáneo por texto y filtros por categoría, ubicación y fecha.
+  * `./js/detalle.js` — Carga dinámica de la ficha de cualquier evento seleccionado (`?id=...`).
+  * `./js/sectores.js` — Mapa interactivo del recinto, selector de cantidades (`+`/`-`), visualización de cupo disponible por sector y cálculo de subtotal en vivo.
+  * `./js/comprador.js` — Formulario con inputs editables y validación reactiva al escribir (estados en foco, error en rojo `#EF4444` y validado en verde `#10B981`).
+  * `./js/pago.js` — Pestañas interactivas de medios de pago (Tarjeta, Mercado Pago, Transferencia), validación de tarjeta en vivo, selector de cuotas y emisión de orden.
+  * `./js/confirmacion.js` — Comprobante dinámico de la orden confirmada (`#PT-2026-XXXX`).
+  * `./js/ticket.js` — Pase digital con código QR, selector interactivo entre entradas emitidas (`Entrada 1 de N`) e impresión/descarga PDF (`window.print()`).
+* `./html/` — **Vistas del flujo de compra:** `detalle.html`, `sectores.html`, `comprador.html`, `pago.html`, `confirmacion.html` y `ticket.html`.
+* `./css/` — **Hojas de estilo modulares:** `style.css`, `index.css`, `detalle.css`, `sectores.css`, `comprador.css`, `pago.css`, `confirmacion.css` y `ticket.css`.
+* `./Assets/` — Recursos gráficos optimizados, nuevo logotipo vectorial (`icon-logo.svg`) y `favicon.svg`.
 
 ---
 

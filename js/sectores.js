@@ -205,7 +205,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                         <span class="sector-bar ${barClass}"></span>
                         <div class="sector-info sector-info-link" data-row-sector="${sec.id}">
                             <h3 class="sector-row-title">${sec.nombre}</h3>
-                            <span class="sector-row-type">${sec.tipo}</span>
+                            <span class="sector-row-type">${sec.tipo} · ${sec.cupo} disponibles</span>
                             <span class="sector-row-price">${window.PulsoStore.formatARS(sec.precio)} c/u</span>
                         </div>
                         <span class="status-pill ${pillClass}">${pillText}</span>
