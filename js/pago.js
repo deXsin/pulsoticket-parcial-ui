@@ -309,10 +309,10 @@ document.addEventListener('DOMContentLoaded', async () => {
         <div id="panel-mercadopago" class="payment-method-panel" hidden>
             <div class="alt-payment-box">
                 <h3 class="alt-payment-title">Pago rápido con cuenta Mercado Pago</h3>
-                <p class="alt-payment-desc">Ingresa el correo o teléfono vinculado a tu cuenta de Mercado Pago para autorizar el débito inmediato de <strong>${window.PulsoStore.formatARS(summary.total)} ARS</strong>.</p>
+                <p class="alt-payment-desc">Ingresa el correo electrónico vinculado a tu cuenta de Mercado Pago para autorizar el débito inmediato de <strong>${window.PulsoStore.formatARS(summary.total)} ARS</strong>.</p>
                 <div class="payment-field" data-pfield="mpCuenta">
                     <div class="field-label-row">
-                        <label for="mp-account" class="payment-field-label">Usuario o Correo de Mercado Pago</label>
+                        <label for="mp-account" class="payment-field-label">Correo electrónico de Mercado Pago</label>
                         <span class="field-state-badge" data-pbadge="mpCuenta">Obligatorio</span>
                     </div>
                     <div class="payment-field-box field-box-default" data-pbox="mpCuenta">
